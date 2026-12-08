@@ -2,9 +2,9 @@
 
 A daily Solana market-research + alerting workflow formula for the make.fun competition [u-cukimbekk-the-daily-solana-research-formula-6210d10f](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f).
 
-[![Prize](https://make.fun/api/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f/badge/prize)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![Entries](https://make.fun/api/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f/badge/entries)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![Deadline](https://make.fun/api/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f/badge/deadline)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Competition](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/didinska21/solana-research-formula/rank.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/didinska21/solana-research-formula/reward.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
 ## How it runs
 
